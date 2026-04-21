@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PesquisaElei</string>
+    <string name="welcome_message">Bem-vindo ao PesquisaElei</string>
+    <string name="email_hint">E-mail</string>
+    <string name="password_hint">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="error_email_empty">Digite seu e-mail</string>
+    <string name="error_email_invalid">E-mail inválido</string>
+    <string name="error_password_empty">Digite sua senha</string>
+    <string name="error_password_short">A senha deve ter pelo menos 6 caracteres</string>
+    <string name="login_success">Login realizado com sucesso!</string>
+</resources>

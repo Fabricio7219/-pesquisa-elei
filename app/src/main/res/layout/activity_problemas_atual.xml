@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/azulConfianca"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp"
+        android:text="Quais os principais problemas?"
+        android:textColor="@color/branco"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <CheckBox
+        android:id="@+id/saude"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Saúde"
+        android:textColor="@color/branco"
+        android:textSize="18sp"
+        android:buttonTint="@color/branco" />
+
+    <CheckBox
+        android:id="@+id/educacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Educação"
+        android:textColor="@color/branco"
+        android:textSize="18sp"
+        android:buttonTint="@color/branco" />
+
+    <CheckBox
+        android:id="@+id/seguranca"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Segurança"
+        android:textColor="@color/branco"
+        android:textSize="18sp"
+        android:buttonTint="@color/branco" />
+
+    <CheckBox
+        android:id="@+id/transporte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Transporte"
+        android:textColor="@color/branco"
+        android:textSize="18sp"
+        android:buttonTint="@color/branco" />
+
+    <CheckBox
+        android:id="@+id/emprego"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Emprego"
+        android:textColor="@color/branco"
+        android:textSize="18sp"
+        android:buttonTint="@color/branco" />
+
+    <CheckBox
+        android:id="@+id/outros"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Outros"
+        android:textColor="@color/branco"
+        android:textSize="18sp"
+        android:buttonTint="@color/branco" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        app:boxStrokeColor="@color/azulAcao"
+        app:hintTextColor="@color/azulConfianca"
+        android:hint="Digite outro problema"
+        android:visibility="gone"
+        android:id="@+id/layoutOutros">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtOutros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            android:inputType="text"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btnProximo"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/verdeConfirmar"
+        android:text="Confirmar"
+        android:textColor="@color/branco"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

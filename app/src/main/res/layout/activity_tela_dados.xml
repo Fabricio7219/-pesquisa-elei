@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/azulConfianca"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dados do Entrevistado"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/branco"
+        android:paddingBottom="20dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="@color/branco">
+
+        <EditText
+            android:id="@+id/edtNome"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Nome completo"
+            android:textColorHint="@color/cinzaPlaceholder"
+            android:textColor="@color/textoPrincipal"
+            android:textSize="16sp"
+            android:background="@android:color/transparent"
+            android:padding="16dp"
+            android:inputType="textPersonName"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="@color/branco">
+
+        <EditText
+            android:id="@+id/edtTelefone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Telefone"
+            android:textColorHint="@color/cinzaPlaceholder"
+            android:textColor="@color/textoPrincipal"
+            android:textSize="16sp"
+            android:background="@android:color/transparent"
+            android:padding="16dp"
+            android:inputType="phone"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="24dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="@color/azulSuave">
+
+        <TextView
+            android:id="@+id/txtEndereco"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Obtendo localização..."
+            android:gravity="center"
+            android:textColor="@color/azulConfianca"
+            android:textSize="14sp"
+            android:padding="12dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Finalizar Pesquisa"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/verdeConfirmar"
+        android:textColor="@color/branco"/>
+
+</LinearLayout>
