@@ -1,67 +1,93 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:padding="24dp"
-    android:background="@color/azulConfianca"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/azulConfianca"
+    android:padding="24dp">
 
-    <TextView
-        android:text="Resultado da Pesquisa"
-        android:textSize="22sp"
-        android:textStyle="bold"
-        android:textColor="@color/branco"
-        android:gravity="center"
-        android:paddingBottom="16dp"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
-
-    <TextView
-        android:id="@+id/txtTotal"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Total: 0"
-        android:textColor="@color/branco"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:gravity="center"
-        android:padding="10dp"/>
+        android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/txtResultado"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textSize="16sp"
-        android:textColor="@color/branco"
-        android:lineSpacingExtra="6dp"
-        android:paddingTop="16dp"
-        android:paddingBottom="16dp"/>
+        <!-- TÍTULO -->
+        <TextView
+            android:text="Resultado da Pesquisa"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/branco"
+            android:gravity="center"
+            android:paddingBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
 
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:background="@color/azulAcao"
-        android:layout_marginBottom="24dp"/>
+        <!-- TOTAL -->
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quant. de pessoas entrevistadas: 0"
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="10dp"/>
 
-    <Button
-        android:id="@+id/btnVoltar"
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:text="Voltar"
-        android:backgroundTint="@color/branco"
-        android:textColor="@color/azulConfianca"
-        android:textStyle="bold"
-        android:textSize="16sp"
-        android:layout_marginBottom="12dp"/>
+        <!-- SUBTITULO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quant. de votos para cada candidato:"
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            android:paddingBottom="10dp"/>
 
-    <Button
-        android:id="@+id/btnFinalizar"
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:text="Finalizar"
-        android:backgroundTint="@color/vermelhoErro"
-        android:textColor="@color/branco"
-        android:textStyle="bold"
-        android:textSize="16sp"/>
+        <!-- RESULTADO TEXTO -->
+        <TextView
+            android:id="@+id/txtResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/branco"
+            android:lineSpacingExtra="6dp"
+            android:paddingBottom="20dp"/>
 
-</LinearLayout>
+        <!-- GRAFICO -->
+        <com.github.mikephil.charting.charts.PieChart
+            android:id="@+id/pieChart"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- LINHA -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/azulAcao"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- BOTÕES -->
+        <Button
+            android:id="@+id/btnVoltar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Voltar"
+            android:backgroundTint="@color/branco"
+            android:textColor="@color/azulConfianca"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnFinalizar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Finalizar"
+            android:backgroundTint="@color/vermelhoErro"
+            android:textColor="@color/branco"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

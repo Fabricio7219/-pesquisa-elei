@@ -59,7 +59,7 @@ public class PesqEstim extends AppCompatActivity {
         listaCards.add(nulo);
         listaCards.add(naosei);
 
-        // Uso do nome correto AppDatabase
+
          db = Room.databaseBuilder(
                 getApplicationContext(),
                 AppDatabase.class, "banco-pesquisa"

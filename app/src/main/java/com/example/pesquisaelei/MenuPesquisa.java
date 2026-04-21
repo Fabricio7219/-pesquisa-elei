@@ -44,7 +44,7 @@ public class MenuPesquisa extends AppCompatActivity {
         });
 
         btnFinalizar.setOnClickListener(v -> {
-            finishActivity();
+            finish();
         });
 
 
